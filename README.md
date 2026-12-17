@@ -1,5 +1,3 @@
-# PredictX
-AI-Powered Industrial Predictive Maintenance System
 # PredictX 🚀
 ### AI-Powered Industrial Predictive Maintenance System
 
